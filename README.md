@@ -2,8 +2,17 @@
 
 Public legal pages for **Spectruma: Audio Visualizer** by **Efface Studios**.
 
-- [Terms of Service](https://shahrukhyousafzai.github.io/spectruma-legal/terms.html)
-- [Privacy Policy](https://shahrukhyousafzai.github.io/spectruma-legal/privacy.html)
+## Live
+
+- [Terms of Service](https://spectruma.surge.sh/terms.html)
+- [Privacy Policy](https://spectruma.surge.sh/privacy.html)
+- [Legal Center](https://spectruma.surge.sh/)
+
+Primary host: **Surge** (`spectruma.surge.sh`).
+
+## Mirror
+
+- [GitHub Pages](https://shahrukhyousafzai.github.io/spectruma-legal/)
 
 ## Structure
 
@@ -12,10 +21,14 @@ Public legal pages for **Spectruma: Audio Visualizer** by **Efface Studios**.
 - `privacy.html` — Privacy Policy
 - `styles.css` — shared responsive styles
 
-## Hosting
+## Deploying
 
-Served with GitHub Pages from the `main` branch root. To update the live pages, commit and
-push to `main`; GitHub Pages redeploys automatically.
+```bash
+npx surge . spectruma.surge.sh
+```
+
+Surge deploys the current directory and reloads the live site. The repository is also
+published to GitHub Pages from the `main` branch.
 
 ## Contact
 
